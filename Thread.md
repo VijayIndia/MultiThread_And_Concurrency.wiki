@@ -6,8 +6,14 @@ Basic Operation performed any Thread API:<br>
 2.Instance of Runnable Interface<br>
 3.Call Thread.start()<br>
 
-All Thread API Techniques differ by the following ways:
+All Thread API Techniques differ by the following ways:<br>
 
-1.Way Thread Class object is created & Runnable implementation 
-2.Providing Runnable object to Thread class object, so separate thread is created and task could run on it.
+1.Way Thread Class object is created & Runnable implementation is created<br> 
+2.Providing Runnable object to Thread class object, so separate thread is created and task could run on it.<br>
 
+|Techniques|Properties|Code|
+|----------|----------|----|
+|Technique1_ThreadClass|i)Starting thread from same class|new ThreadTask();//Caller Function <br><br>class ThreadTask{<br><br>&nbsp;&nbsp;public void run(){<br>&nbsp;&nbsp;&nbsp;//logic<br>&nbsp;&nbsp;}<br><br>&nbsp;&nbsp;public ThreadTask(){<br>&nbsp;&nbsp;&nbsp;t.start();//Call run() method<br>&nbsp;&nbsp;}<br>}<br>|
+|Technique2_ThreadClass|i)Starting Thread from another class<br>ii)It gives more controller of the thread than Technique1<br>|new Thread().start();//Calls run() Function<br><br>class ThreadTask{<br><br>&nbsp;&nbsp;public void run(){<br>&nbsp;&nbsp;&nbsp;//logic<br>&nbsp;&nbsp;}<br><br>&nbsp;&nbsp;public ThreadTask(){<br>&nbsp;&nbsp;}<br>}<br>|
+|Technique3_RunnableInterface|||
+|Technique4_RunnableInterface|||

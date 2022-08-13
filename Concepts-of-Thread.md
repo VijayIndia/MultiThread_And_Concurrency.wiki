@@ -12,3 +12,6 @@
 **Thread Creation is Costly:**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Thread creation is costly because we need to create a separate stack, its own registers copy which is needed for context switching.<br>
 
+**Executor Service :**<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Executor Service internally uses blocked Queue.<br>
+ 

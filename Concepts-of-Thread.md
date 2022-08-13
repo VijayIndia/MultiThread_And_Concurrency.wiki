@@ -7,4 +7,4 @@
 
 
 **Preferred Approach of Thread Class vs Runnable Interface :**<br>
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;             Implementing Runnable interface is the preferred approach.<br>
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;             Implementing Runnable interface is the preferred approach.As extending thread is not adding any functionality to that class, its only used for running the thread, so we can use it for Runnable instead of thread.<br>

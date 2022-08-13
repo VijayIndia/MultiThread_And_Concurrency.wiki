@@ -8,3 +8,7 @@
 
 **Preferred Approach of Thread Class vs Runnable Interface :**<br>
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;             Implementing Runnable interface is the preferred approach.As extending thread is not adding any functionality to that class, its only used for running the thread, so we can use it for Runnable instead of thread.<br>
+
+**Thread Creation is Costly:**<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Thread creation is costly because we need to create a separate stack, its own registers copy which is needed for context switching.<br>
+

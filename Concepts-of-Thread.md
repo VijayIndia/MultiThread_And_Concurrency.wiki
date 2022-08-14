@@ -15,3 +15,5 @@
 **Executor Service :**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Executor Service internally uses blocked Queue.<br>
  
+**Interrupted Exception:**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When a thread is in blocked state and interrupted , then interrupted Exception is thrown

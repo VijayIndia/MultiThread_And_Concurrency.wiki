@@ -22,11 +22,17 @@
 Thread stop shouldn't be used as it stops abruptly, whereas Thread.interrupted() should be used as it requests thread to stop on its own.<br> 
 
 **Stages of Thread:**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)New<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Runnable<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Timed Waiting<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv)Waiting<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;v)Blocked<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vi)Terminated<br>
+|Stage|Thread action|
+|-----|-------------|
+|New|When a thread is created|
+|Runnable - Ready state|When a thread is waiting for CPU allocation.<br> When a thread is allocated 5 min of CPU time but it completed processing in 1 min.<br> It has Thread.yield() method which thread will use to hand over cpu cycle to some other thread<br>|
+|Runnable - Runnable state|When a thread has CPU allocated and processing the data|
+|Timed Waiting|wait(millis),join(millis),sleep(millis)|
+|Waiting|wait() or join() method |
+|Blocked|Waiting for lock over the object|
+|Terminated|Thread Exited or terminated|
+
+![ThreadStates](https://user-images.githubusercontent.com/15185122/184542957-1ceb0526-f9d0-430b-8d78-c356d9473de2.png)
+
 
 

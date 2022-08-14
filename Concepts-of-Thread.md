@@ -34,5 +34,10 @@ Thread stop shouldn't be used as it stops abruptly, whereas Thread.interrupted()
 
 ![ThreadStates](https://user-images.githubusercontent.com/15185122/184542957-1ceb0526-f9d0-430b-8d78-c356d9473de2.png)
 
+**Daemon Thread and its usage:**<br>
+i)The main purpose of it is to run a thread in background.<br>
+ii)its mostly used for Garbage collection and statistics analytics.<br>
+iii)It allows the JVM to exit the application , if only daemon threads are running and all other threads have exited.<br> 
+
 
 

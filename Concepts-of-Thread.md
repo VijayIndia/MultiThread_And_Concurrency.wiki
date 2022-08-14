@@ -16,4 +16,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Executor Service internally uses blocked Queue.<br>
  
 **Interrupted Exception:**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When a thread is in blocked state and interrupted , then interrupted Exception is thrown
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When a thread is in blocked state and interrupted , then interrupted Exception is thrown<br>
+
+**Thread stop vs Interrupted:**<br>
+Thread stop shouldn't be used as it stops abruptly, whereas Thread.interrupted() should be used as it requests thread to stop on its own.<br> 

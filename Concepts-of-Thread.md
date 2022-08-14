@@ -20,3 +20,13 @@
 
 **Thread stop vs Interrupted:**<br>
 Thread stop shouldn't be used as it stops abruptly, whereas Thread.interrupted() should be used as it requests thread to stop on its own.<br> 
+
+**Stages of Thread:**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)New<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Runnable<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Timed Waiting<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv)Waiting<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;v)Blocked<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vi)Terminated<br>
+
+
